@@ -1,0 +1,23 @@
+/* TeknoFix Admin - penyesuaian Bootstrap */
+:root {
+  --tf-primary: #0b5ed7;
+  --tf-dark: #0f2742;
+  --tf-border: #d8e0ea;
+}
+body { background: #f4f7fb; color: #172033; }
+.navbar { background: #fff !important; }
+.navbar-brand { color: var(--tf-dark) !important; }
+.sidebar-nav { position: sticky; top: 5rem; }
+.sidebar-link { color: #344054; border-radius: .65rem; padding: .7rem .85rem; }
+.sidebar-link:hover, .sidebar-link.active { background: var(--tf-primary); color: #fff; }
+.card { border: 1px solid var(--tf-border); border-radius: .9rem; box-shadow: 0 3px 12px rgba(15, 23, 42, .05); }
+.stat-card { border-left: 4px solid var(--tf-primary); }
+.table thead th { background: #eaf0f7; color: #26364b; white-space: nowrap; }
+.table td { vertical-align: middle; }
+.form-label { font-weight: 600; }
+.page-heading { color: var(--tf-dark); }
+.badge-status { min-width: 88px; }
+.toast-container { z-index: 1090; }
+@media (max-width: 991.98px) {
+  .sidebar-nav { position: static; }
+}
