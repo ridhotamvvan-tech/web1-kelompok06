@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Hubungi TeknoFix untuk konsultasi dan pendaftaran servis laptop atau komputer.">
+  <title>Kontak & Pendaftaran Servis — TeknoFix</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#konten-utama">Langsung ke konten utama</a>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand-logo" href="index.html">TeknoFix</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-utama" data-nav-toggle>Menu</button>
+      <nav aria-label="Navigasi utama">
+        <ul class="nav-list" id="nav-utama" data-nav-list>
+          <li><a href="index.html">Beranda</a></li>
+          <li><a href="tentang.html">Tentang</a></li>
+          <li><a href="layanan.html">Layanan & Harga</a></li>
+          <li><a href="kontak.html" aria-current="page">Kontak</a></li>
+          <li><a href="admin/data.html">Admin</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="konten-utama">
+    <section class="section">
+      <div class="container">
+        <h1>Kontak & Pendaftaran Servis</h1>
+        <p>Isi formulir berikut untuk mengajukan pemeriksaan laptop atau komputer. Data pada formulir ini merupakan simulasi untuk tugas Pemrograman Web 1.</p>
+        <div class="grid-2">
+          <section class="card">
+            <h2>Formulir Pengajuan Servis</h2>
+            <form id="contactForm" novalidate>
+              <div class="form-group">
+                <label for="nama">Nama lengkap</label>
+                <input id="nama" name="nama" type="text" minlength="3" maxlength="80" autocomplete="name" required>
+              </div>
+              <div class="form-group">
+                <label for="email">Alamat email</label>
+                <input id="email" name="email" type="email" autocomplete="email" required>
+              </div>
+              <div class="form-group">
+                <label for="telepon">Nomor telepon</label>
+                <input id="telepon" name="telepon" type="tel" inputmode="tel" pattern="[0-9+() -]{8,20}" autocomplete="tel" required>
+              </div>
+              <div class="form-group">
+                <label for="perangkat">Jenis perangkat</label>
+                <select id="perangkat" name="perangkat" required>
+                  <option value="">Pilih perangkat</option>
+                  <option>Laptop</option>
+                  <option>Komputer Desktop</option>
+                  <option>All-in-One PC</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="layanan">Jenis layanan</label>
+                <select id="layanan" name="layanan" required>
+                  <option value="">Pilih layanan</option>
+                  <option>Diagnostik menyeluruh</option>
+                  <option>Cleaning & Repaste</option>
+                  <option>Instalasi ulang OS</option>
+                  <option>Upgrade SSD / RAM</option>
+                  <option>Ganti LCD / Engsel</option>
+                  <option>Perbaikan motherboard</option>
+                  <option>Lainnya</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="keluhan">Keluhan / kerusakan</label>
+                <textarea id="keluhan" name="keluhan" rows="4" minlength="10" maxlength="500" required></textarea>
+              </div>
+              <button class="btn btn-primary" type="submit">Kirim Pengajuan</button>
+              <div id="formFeedback" class="feedback-box" role="alert" aria-live="polite"></div>
+            </form>
+          </section>
+          <aside class="card">
+            <h2>Informasi TeknoFix</h2>
+            <p><strong>Email:</strong> halo@teknofix.example</p>
+            <p><strong>Telepon:</strong> 0812-0000-0106</p>
+            <p><strong>Jam layanan:</strong> Senin–Sabtu, 09.00–17.00</p>
+            <img src="assets/img/Profil-workshop.jpeg" alt="Area kerja teknisi TeknoFix" width="800" height="533">
+            <p>Teknisi akan melakukan pemeriksaan awal dan menghubungi pelanggan untuk konfirmasi estimasi biaya. Informasi kontak ini merupakan data ilustrasi.</p>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div><strong>TeknoFix Servis</strong><p>Layanan servis laptop & komputer (proyek pembelajaran).</p></div>
+      <div><p><a href="layanan.html">Lihat layanan</a> · <a href="admin/data.html">Dashboard Admin</a></p></div>
+    </div>
+  </footer>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
