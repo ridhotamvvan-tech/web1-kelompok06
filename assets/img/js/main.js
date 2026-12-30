@@ -1,4 +1,4 @@
-/* TeknoFix - navigasi dan validasi formulir kontak */
+/* TeknoFix - navigasi, filter layanan, dan validasi formulir kontak */
 document.addEventListener("DOMContentLoaded", () => {
   const navToggle = document.querySelector("[data-nav-toggle]");
   const navList = document.querySelector("[data-nav-list]");
@@ -10,12 +10,30 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }
 
+  const filterButtons = document.querySelectorAll("[data-service-filter]");
+  const serviceCards = document.querySelectorAll("[data-category]");
+  if (filterButtons.length && serviceCards.length) {
+    filterButtons.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const category = btn.dataset.serviceFilter;
+        filterButtons.forEach((item) => item.classList.remove("is-active"));
+        btn.classList.add("is-active");
+
+        serviceCards.forEach((card) => {
+          const match = category === "semua" || card.dataset.category === category;
+          card.hidden = !match;
+        });
+      });
+    });
+  }
+
   const form = document.querySelector("#contactForm");
   if (!form) return;
 
   const feedback = document.querySelector("#formFeedback");
 
   function showFeedback(message, type) {
+    if (!feedback) return;
     feedback.textContent = message;
     feedback.className = `feedback-box ${type}`;
   }
