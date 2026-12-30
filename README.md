@@ -45,9 +45,9 @@ web1-kelompok06/
 ## Pembagian Tugas Kelompok
 | Anggota | Peran | Tanggung Jawab |
 | :--- | :--- | :--- |
-| **A** — *(Nama / NIM)* | Ketua & Integrator | `index.html`, `admin/index.html`, repositori GitHub, merge, GitHub Pages, `README.md` |
-| **B** — *(Nama / NIM)* | Website Statis | `tentang.html`, `layanan.html`, `admin/laporan.html`, `assets/css/style.css` |
-| **C** — *(Nama / NIM)* | Dashboard Data | `kontak.html`, `assets/js/main.js`, `admin/data.html`, `admin/css/admin.css`, `admin/js/data.js` |
+| **A** — *(Dede Ridho / 2510010414)* | Ketua & Integrator | `index.html`, `admin/index.html`, repositori GitHub, merge, GitHub Pages, `README.md` |
+| **B** — *(Syiddatul Muhibah / 2510010281)* | Website Statis | `tentang.html`, `layanan.html`, `admin/laporan.html`, `assets/css/style.css` |
+| **C** — *(Seftiana Noormah Darani / 2510010119)* | Dashboard Data | `kontak.html`, `assets/js/main.js`, `admin/data.html`, `admin/css/admin.css`, `admin/js/data.js` |
 
 ## Cara Menjalankan Lokal
 1. Clone atau ekstrak folder proyek ini.
