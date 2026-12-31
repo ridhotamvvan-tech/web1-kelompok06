@@ -55,9 +55,10 @@ web1-kelompok06/
 3. Jalankan `index.html` menggunakan ekstensi **Live Server**.
 
 ## Sumber Aset
-1. Logo.png : Gemini
-2. Background.jpg : Gemini
-3. Background (2).jpg: Gemini
-4. koleksi.jpeg : Gemini
-5. koleksi2.jpeg : Gemini
-6. koleksi3.jpeg : Gemini
+Sumber Aset Img
+Diagnostik-board.jpeg : Gemini
+Ganti-lcd.jpeg : Gemini
+Hero-servis.jpeg : Gemini
+Profil-workshop.jpeg : Gemini
+Upgrade-ssd.jpeg : Gemini
+cleaning-thermal.jpeg : Gemini
