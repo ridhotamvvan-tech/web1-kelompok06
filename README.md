@@ -56,9 +56,9 @@ web1-kelompok06/
 
 ## Sumber Aset
 Sumber Aset Img
-Diagnostik-board.jpeg : Gemini
-Ganti-lcd.jpeg : Gemini
-Hero-servis.jpeg : Gemini
-Profil-workshop.jpeg : Gemini
-Upgrade-ssd.jpeg : Gemini
-cleaning-thermal.jpeg : Gemini
+1. Diagnostik-board.jpeg : Gemini
+2. Ganti-lcd.jpeg : Gemini
+3. Hero-servis.jpeg : Gemini
+4. Profil-workshop.jpeg : Gemini
+5. Upgrade-ssd.jpeg : Gemini
+6. cleaning-thermal.jpeg : Gemini
